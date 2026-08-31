@@ -1,3 +1,5 @@
+
+
 # headscale
 
 自建 headscale 服务，自建 derper 节点
@@ -17,6 +19,8 @@
 1. 搭建自己的 Headscale：通过 Headscale 管理自己的节点。
 2. 部署 Caddy 服务：通过 Caddy 完成反向代理。
 3. 搭建自己的 DERP 服务：通过自己搭建的 DERP 节点加速节点之间的访问。
+
+示例中的各 Docker 服务都使用外部网络 `headscale-network`。
 
 
 ## 2、效果对比
